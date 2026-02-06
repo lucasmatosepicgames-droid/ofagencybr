@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Resultados comprovados da OF Agency - Casos de sucesso e depoimentos de clientes satisfeitas" />
+    <meta name="theme-color" content="#1e3a8a" />
+    <title>Nossos Resultados | OF Agency</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #000;
+        color: #fff;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      /* Page Transition Overlay */
+      .page-transition {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 1;
+        animation: fadeOut 0.8s ease-out 0.5s forwards;
+      }
+
+      .page-transition::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        animation: shine 1s ease-in-out infinite;
+      }
+
+      @keyframes fadeOut {
+        to {
+          opacity: 0;
+          visibility: hidden;
+        }
+      }
+
+      @keyframes shine {
+        to {
+          left: 100%;
+        }
+      }
+
+      .transition-logo {
+        font-size: 48px;
+        font-weight: bold;
+        letter-spacing: 3px;
+        animation: pulse 1s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%, 100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+        50% {
+          transform: scale(1.1);
+          opacity: 0.8;
+        }
+      }
+
+      /* Main Content Animation */
+      .content-wrapper {
+        opacity: 0;
+        animation: contentFadeIn 0.8s ease-out 0.8s forwards;
+      }
+
+      @keyframes contentFadeIn {
+        to {
+          opacity: 1;
+        }
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header */
+      header {
+        padding: 30px 0;
+        background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 20px rgba(30, 58, 138, 0.3);
+      }
+
+      .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 2px;
+      }
+
+      .back-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 25px;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 50px;
+        font-size: 16px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .back-button:hover {
+        background: rgba(255, 255, 255, 0.2);
+        transform: translateX(-5px);
+        border-color: rgba(255, 255, 255, 0.4);
+      }
+
+      /* Hero Section */
+      .hero {
+        padding: 100px 20px 60px;
+        text-align: center;
+        background: linear-gradient(180deg, #1a1a1a 0%, #000 100%);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+        animation: pulse-hero 3s ease-in-out infinite;
+      }
+
+      @keyframes pulse-hero {
+        0%, 100% {
+          transform: scale(1);
+          opacity: 0.5;
+        }
+        50% {
+          transform: scale(1.1);
+          opacity: 0.8;
+        }
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        animation: fadeInDown 1s ease-out;
+      }
+
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-50px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .hero h1 {
+        font-size: 56px;
+        margin-bottom: 20px;
+        background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 800;
+      }
+
+      .hero p {
+        font-size: 22px;
+        color: #ccc;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.8;
+      }
+
+      /* Stats Section */
+      .stats-section {
+        padding: 80px 20px;
+        background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+        position: relative;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        text-align: center;
+        margin-bottom: 60px;
+      }
+
+      .stat-item {
+        padding: 30px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        transition: all 0.3s ease;
+        opacity: 0;
+        transform: translateY(50px);
+        animation: slideUpFade 0.8s ease-out forwards;
+      }
+
+      .stat-item:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+
+      .stat-item:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+
+      .stat-item:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+
+      .stat-item:nth-child(4) {
+        animation-delay: 0.4s;
+      }
+
+      @keyframes slideUpFade {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .stat-item:hover {
+        transform: translateY(-10px) scale(1.05);
+        background: rgba(255, 255, 255, 0.15);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      }
+
+      .stat-item h2 {
+        font-size: 56px;
+        margin-bottom: 10px;
+        font-weight: 800;
+        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      .stat-item p {
+        font-size: 18px;
+        opacity: 0.95;
+        font-weight: 500;
+      }
+
+      /* Results Gallery */
+      .results-gallery {
+        padding: 80px 20px;
+        background: #0a0a0a;
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 42px;
+        margin-bottom: 60px;
+        background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 800;
+        position: relative;
+        animation: fadeInScale 0.8s ease-out;
+      }
+
+      @keyframes fadeInScale {
+        from {
+          opacity: 0;
+          transform: scale(0.9);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      .section-title::after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 4px;
+        background: linear-gradient(90deg, transparent, #2563eb, transparent);
+        animation: expandLine 1.5s ease-out 0.5s forwards;
+      }
+
+      @keyframes expandLine {
+        to {
+          width: 200px;
+        }
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+        margin-bottom: 60px;
+      }
+
+      .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        transition: all 0.4s ease;
+        background: #1a1a1a;
+        animation: scaleIn 0.6s ease-out;
+      }
+
+      @keyframes scaleIn {
+        from {
+          opacity: 0;
+          transform: scale(0.9);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      .gallery-item:hover {
+        transform: scale(1.05) rotate(1deg);
+        box-shadow: 0 20px 50px rgba(37, 99, 235, 0.4);
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: all 0.4s ease;
+      }
+
+      .gallery-item:hover img {
+        filter: brightness(1.1);
+        transform: scale(1.1);
+      }
+
+      .gallery-item::after {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: linear-gradient(
+          45deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.1) 50%,
+          transparent 70%
+        );
+        transform: rotate(45deg);
+        animation: shine-gallery 3s infinite;
+      }
+
+      @keyframes shine-gallery {
+        0% {
+          left: -50%;
+        }
+        100% {
+          left: 150%;
+        }
+      }
+
+      .gallery-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 30px;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+        transform: translateY(100%);
+        transition: transform 0.4s ease;
+      }
+
+      .gallery-item:hover .gallery-overlay {
+        transform: translateY(0);
+      }
+
+      .gallery-overlay h3 {
+        font-size: 22px;
+        margin-bottom: 10px;
+        color: #3b82f6;
+      }
+
+      .gallery-overlay p {
+        font-size: 16px;
+        color: #ccc;
+      }
+
+      /* Testimonials Section */
+      .testimonials {
+        padding: 80px 20px;
+        background: #000;
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 40px;
+      }
+
+      .testimonial-card {
+        background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+        padding: 40px;
+        border-radius: 20px;
+        border-left: 5px solid #2563eb;
+        position: relative;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        opacity: 0;
+        transform: translateX(-50px);
+        animation: slideInRight 0.8s ease-out forwards;
+      }
+
+      .testimonial-card:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+
+      .testimonial-card:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+
+      .testimonial-card:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+
+      .testimonial-card:nth-child(4) {
+        animation-delay: 0.4s;
+      }
+
+      @keyframes slideInRight {
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      .testimonial-card::before {
+        content: '"';
+        position: absolute;
+        top: 20px;
+        left: 30px;
+        font-size: 80px;
+        color: rgba(37, 99, 235, 0.2);
+        font-family: Georgia, serif;
+        line-height: 1;
+        transition: all 0.3s ease;
+      }
+
+      .testimonial-card:hover::before {
+        color: rgba(37, 99, 235, 0.4);
+        transform: scale(1.2);
+      }
+
+      .testimonial-card:hover {
+        transform: translateY(-10px) translateX(10px);
+        box-shadow: -10px 20px 40px rgba(37, 99, 235, 0.3);
+        border-left-width: 8px;
+      }
+
+      .testimonial-text {
+        font-size: 16px;
+        color: #ccc;
+        margin-bottom: 25px;
+        line-height: 1.8;
+        position: relative;
+        z-index: 1;
+      }
+
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .author-avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        animation: float-avatar 3s ease-in-out infinite;
+        box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+      }
+
+      @keyframes float-avatar {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+
+      .testimonial-card:hover .author-avatar {
+        transform: scale(1.15) rotate(5deg);
+        box-shadow: 0 8px 25px rgba(37, 99, 235, 0.6);
+      }
+
+      .author-info h4 {
+        font-size: 18px;
+        color: #3b82f6;
+        margin-bottom: 5px;
+      }
+
+      .author-info p {
+        font-size: 14px;
+        color: #888;
+      }
+
+      .rating {
+        color: #fbbf24;
+        font-size: 18px;
+        margin-bottom: 15px;
+        animation: pulse-stars 2s ease-in-out infinite;
+      }
+
+      @keyframes pulse-stars {
+        0%, 100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.8;
+          transform: scale(1.05);
+        }
+      }
+
+      /* Telegram Section */
+      .telegram-section {
+        padding: 80px 20px;
+        background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .telegram-section::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 500px;
+        height: 500px;
+        background: radial-gradient(circle, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+        animation: pulse-bg 3s ease-in-out infinite;
+      }
+
+      .telegram-content {
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .telegram-icon {
+        font-size: 80px;
+        margin-bottom: 20px;
+        animation: bounce 2s ease-in-out infinite;
+      }
+
+      @keyframes bounce {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+      }
+
+      .telegram-content h2 {
+        font-size: 38px;
+        margin-bottom: 15px;
+        background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 800;
+      }
+
+      .telegram-content p {
+        font-size: 18px;
+        color: #ccc;
+        margin-bottom: 35px;
+      }
+
+      .telegram-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 20px 50px;
+        background: linear-gradient(135deg, #0088cc 0%, #229ED9 100%);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 50px;
+        font-size: 18px;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 30px rgba(0, 136, 204, 0.4);
+        position: relative;
+        overflow: hidden;
+        animation: pulse-telegram 2s ease-in-out infinite;
+      }
+
+      @keyframes pulse-telegram {
+        0%, 100% {
+          box-shadow: 0 10px 30px rgba(0, 136, 204, 0.4);
+          transform: scale(1);
+        }
+        50% {
+          box-shadow: 0 15px 40px rgba(0, 136, 204, 0.6);
+          transform: scale(1.02);
+        }
+      }
+
+      .telegram-button::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.3);
+        transform: translate(-50%, -50%);
+        transition: width 0.6s, height 0.6s;
+      }
+
+      .telegram-button:hover::before {
+        width: 400px;
+        height: 400px;
+      }
+
+      .telegram-button:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 20px 50px rgba(0, 136, 204, 0.7);
+      }
+
+      .telegram-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        transition: all 0.3s ease;
+        position: relative;
+        z-index: 1;
+      }
+
+      .telegram-button:hover .telegram-logo {
+        transform: rotate(360deg) scale(1.2);
+        background: rgba(255, 255, 255, 0.3);
+      }
+
+      .telegram-logo svg {
+        animation: float 3s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-3px);
+        }
+      }
+
+      /* CTA Section */
+      .cta-section {
+        padding: 100px 20px;
+        text-align: center;
+        background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+        position: relative;
+      }
+
+      .cta-section h2 {
+        font-size: 44px;
+        margin-bottom: 20px;
+        font-weight: 800;
+      }
+
+      .cta-section p {
+        font-size: 20px;
+        margin-bottom: 40px;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cta-button {
+        display: inline-block;
+        padding: 18px 45px;
+        background: #fff;
+        color: #1e3a8a;
+        text-decoration: none;
+        border-radius: 50px;
+        font-size: 18px;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        position: relative;
+        overflow: hidden;
+        animation: pulse-cta 2s ease-in-out infinite;
+      }
+
+      @keyframes pulse-cta {
+        0%, 100% {
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        50% {
+          box-shadow: 0 15px 40px rgba(255, 255, 255, 0.4);
+        }
+      }
+
+      .cta-button::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        border-radius: 50%;
+        background: rgba(30, 58, 138, 0.2);
+        transform: translate(-50%, -50%);
+        transition: width 0.6s, height 0.6s;
+      }
+
+      .cta-button:hover::before {
+        width: 400px;
+        height: 400px;
+      }
+
+      .cta-button:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+      }
+
+      /* Footer */
+      footer {
+        padding: 40px 20px;
+        text-align: center;
+        background: #000;
+        border-top: 1px solid #2a2a2a;
+        color: #666;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 36px;
+        }
+
+        .hero p {
+          font-size: 18px;
+        }
+
+        .section-title {
+          font-size: 32px;
+        }
+
+        .stat-item h2 {
+          font-size: 42px;
+        }
+
+        .gallery-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .header-content {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .logo {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition">
+      <div class="transition-logo">🚀 OF AGENCY</div>
+    </div>
+
+    <div class="content-wrapper">
+      <header>
+        <div class="container">
+          <div class="header-content">
+            <div class="logo">🚀 OF AGENCY</div>
+            <a href="./index.html" class="back-button">
+              ← Voltar ao Início
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Nossos Resultados</h1>
+          <p>
+            Transformamos modelos em marcas lucrativas com resultados
+            comprovados e mensuráveis. Veja o que conquistamos para nossas
+            clientes.
+          </p>
+        </div>
+      </section>
+
+      <section class="stats-section">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <h2>+350%</h2>
+              <p>Aumento médio em faturamento</p>
+            </div>
+            <div class="stat-item">
+              <h2>+15</h2>
+              <p>Modelos satisfeitas</p>
+            </div>
+            <div class="stat-item">
+              <h2>R$ 500K+</h2>
+              <p>Gerados para nossos clientes</p>
+            </div>
+            <div class="stat-item">
+              <h2>24/7</h2>
+              <p>Suporte e atendimento</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="results-gallery">
+        <div class="container">
+          <h2 class="section-title">Provas Reais</h2>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="./img1.png" alt="Recorde de vendas diárias" />
+              <div class="gallery-overlay">
+                <h3>Recordes Diários</h3>
+                <p>Faturamento consistente acima de R$ 1.000/dia</p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="./img2.jpg" alt="Faturamento acumulado" />
+              <div class="gallery-overlay">
+                <h3>Faturamento Total</h3>
+                <p>Mais de R$ 128K gerados para uma única modelo</p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="./img3.jpg" alt="Estatísticas de assinantes" />
+              <div class="gallery-overlay">
+                <h3>Engajamento Premium</h3>
+                <p>Mais de 25 mil assinantes ativos com 97,91% de faturamento superior</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <div class="container">
+          <h2 class="section-title">O Que Nossas Clientes Dizem</h2>
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">
+                "Já tive uma experiência no passado com outra agência, mas não curti... era muita pressão e pouco resultado! Mas com a OF AGENCY, eu senti que tive resultados melhores, sem precisar dispor do meu tempo, eles cuidam e fazem de tudo!"
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">L</div>
+                <div class="author-info">
+                  <h4>Luna</h4>
+                  <p>Cliente desde 2025</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">
+                "O atendimento no chat deles é surreal! Eles sabem exatamente
+                como conduzir as conversas e maximizar cada venda. Minha renda
+                mensal aumentou em mais de 4x."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">B</div>
+                <div class="author-info">
+                  <h4>Bianca</h4>
+                  <p>Cliente desde 2024</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">
+                "Por motivos pessoais tive que sair do mercado, mas quando estive, certamente me ajudou muito financeiramente e se voltasse, com certeza iria voltar com a OF AGENCY."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">M</div>
+                <div class="author-info">
+                  <h4>Michelly</h4>
+                  <p>Trabalhou conosco em 2024</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">
+                "Trabalhando sozinha, me sentia travada, os ganhos ficavam limitados e não tinha conhecimento de como desbloquear e começar a faturar mais, quando me uni a OF AGENCY, senti que esse tempo todo estava desperdiçando clientes! Porque eles trouxeram para mim 2x mais clientes! e o melhor, eles trouxeram 2x mais clientes e eles mesmo atendiam eles, então eu só ficava responsável por enviar os conteúdos."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">I</div>
+                <div class="author-info">
+                  <h4>Isabelly</h4>
+                  <p>desde 2023</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="telegram-section">
+        <div class="container">
+          <div class="telegram-content">
+            <div class="telegram-icon">📱</div>
+            <h2>Entre no nosso canal</h2>
+            <p>No nosso canal, mostramos mais nossos resultados,postamos dicas, estrategias e atualizacoes em tempo real! Nos acompanhe!</p>
+            <a href="https://t.me/+s7ABMXpWOhE0ZDYx" target="_blank" rel="noopener noreferrer" class="telegram-button">
+              <span class="telegram-logo">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"/>
+                </svg>
+              </span>
+              Entrar no Grupo do Telegram
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container">
+          <h2>Pronta Para Multiplicar Seus Resultados?</h2>
+          <p>
+            Junte-se às modelos que já transformaram suas carreiras conosco
+          </p>
+          <a
+            href="https://wa.me/5531995197920?text=Olá!%20Vi%20os%20resultados%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20OF%20Agency"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-button"
+            >Começar Agora</a
+          >
+        </div>
+      </section>
+
+      <footer>
+        <div class="container">
+          <p>&copy; 2024 OF Agency. Todos os direitos reservados.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+
+      // Add entrance animation to elements on scroll
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Observe elements for animation
+      document.querySelectorAll('.gallery-item, .testimonial-card, .stat-item').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'all 0.6s ease-out';
+        observer.observe(el);
+      });
+    </script>
+  </body>
+</html>
